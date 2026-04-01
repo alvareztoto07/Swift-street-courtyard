@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swift Street Courtyard</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f7f7f7;
+  color: #333;
+}
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+h2 {
+  color: #2c3e50;
+}
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2c3e50;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Swift Street Courtyard</h1>
+  <p>Santa Cruz’s Westside Gathering Place</p>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>
+    Swift Street Courtyard is a revitalized industrial space in Santa Cruz,
+    now home to wineries, breweries, cafés, shops, and creative businesses.
+    It’s a walkable, community-focused destination perfect for relaxing,
+    exploring, and enjoying local food and drink.
+  </p>
+</section>
+
+<section>
+  <h2>Highlights</h2>
+  <ul>
+    <li>Wine tasting rooms & craft breweries</li>
+    <li>Local cafés, bakeries, and restaurants</li>
+    <li>Boutique shops & art spaces</li>
+    <li>Outdoor seating and community vibe</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⭐ Reviews (4.5 ★ from 84 reviews)</h2>
+
+  <div class="card">
+    <strong>Christine</strong><br>
+    <p>
+      "Awesome place to grab a coffee at 11th Hour Coffee, relax with your laptop,
+      read a book, or even knit with friends. There's even a yarn shop in the courtyard."
+    </p>
+  </div>
+
+  <div class="card">
+    <strong>Intelligent Tiger</strong><br>
+    <p>
+      "A very pleasant place to visit. Sunny, well-kept, and a good place to take a walk
+      and enjoy the Westside atmosphere."
+    </p>
+  </div>
+
+  <div class="card">
+    <strong>Paul Raney</strong><br>
+    <p>
+      "Excited to see 11th Hour taking over and continuing to serve Kelly’s pastries—
+      feels like things have come full circle."
+    </p>
+  </div>
+
+</section>
+
+<section>
+  <h2>Visit</h2>
+  <p>
+    746 Swift St<br>
+    Santa Cruz, CA<br>
+    Open Daily: 9 AM – 8 PM
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Swift Street Courtyard</p>
+</footer>
+
+</body>
+</html>
